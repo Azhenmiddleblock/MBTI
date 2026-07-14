@@ -3,7 +3,7 @@ checkpoints（baidu）:
 链接: https://pan.baidu.com/s/1pJF0zOFJ7C9VW3NqoArmgA 提取码: b6c3 
 --来自百度网盘超级会员v8的分享
 
-# MBTI: Multi-Branch Efficient Fine-Tuning for HSI Classification
+# MBTI: A Multi-Branch Efficient Fine-Tuning Framework for Hyperspectral Image Classification with Foundation Models
 
 This repository contains the code, data, pretrained weights, and final checkpoints used to reproduce the MBTI results reported in the paper.
 
